@@ -53,7 +53,9 @@ a.credit{
  font-size:19px;line-height:1.2;font-weight:600;letter-spacing:-.4px
 }
 .credit strong{display:flex;align-items:center;gap:9px;margin-top:3px;color:#99f5d6;font-size:28px;font-weight:800;letter-spacing:.3px}
-.credit-mark{width:24%;max-width:68px;flex-shrink:0}
+.portrait{position:relative;width:24%;max-width:68px;flex-shrink:0;margin-right:4px}
+.portrait img{display:block;width:100%;border-radius:50%;border:2px solid #87dfc6}
+.credit-mark{position:absolute;width:52%;right:-10%;bottom:-4%;background:#102f36;border-radius:50%;padding:3px;border:1px solid #529d94}
 .credit-arrow{margin-left:auto;align-self:flex-start;color:#99f5d6}
 a.credit:is(:hover,:focus-visible){border-color:#99f5d6;background-color:#215759;box-shadow:0 0 20px #6fecbf26}
 a.credit:focus-visible{outline:3px solid white;outline-offset:4px}
@@ -143,12 +145,12 @@ dialog::backdrop{background:#102f36a1}dialog article{min-width:0}dialog h3{margi
 <div style="font-size:17px;margin-bottom:8px">Quality, inference speed and energy efficiency on an RTX 5090 Laptop GPU</div>
 <div id="subtitle">2,148 trials</div></div>
 <a class="credit" rel="author noopener" target="_blank" href="https://www.linkedin.com/in/leonardossa" aria-label="Who made this? LPU on LinkedIn">
-  <svg class="credit-mark" aria-hidden="true" viewBox="0 0 72 72" fill="none" stroke="#92ffda" stroke-width="1.6" stroke-linejoin="round">
+  <span class="portrait"><img alt="" src="profile.jpeg"><svg class="credit-mark" aria-hidden="true" viewBox="0 0 72 72" fill="none" stroke="#92ffda" stroke-width="1.6" stroke-linejoin="round">
     <defs><linearGradient id="facet" x2="1" y2="1"><stop stop-color="#c5ffde"/><stop offset="1" stop-color="#45dabc"/></linearGradient></defs>
     <path d="M4 49 36 32 68 49 36 66Z" fill="#24ab94" fill-opacity=".26"/>
     <path d="M4 36 36 19 68 36 36 53Z" fill="#28b89a" fill-opacity=".7"/>
     <path d="M4 23 36 6 68 23 36 40Z M24 23 36 29 48 23 36 17Z" fill="url(#facet)" fill-rule="evenodd"/>
-  </svg>
+  </svg></span>
   <span>Who made this?
     <strong>LPU
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
